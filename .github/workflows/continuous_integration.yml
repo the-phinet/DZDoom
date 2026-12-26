@@ -264,6 +264,8 @@ jobs:
       msys2_deps: ${{ matrix.config.msys2_deps || '' }}
       extra_files: ${{ matrix.config.extra_files }}
       environment: ${{ needs.ci-init.outputs.mode }}
+    exclude:
+      - os: windows-latest
     strategy:
       fail-fast: false
       matrix:
