@@ -75,7 +75,6 @@ bool IsFloat (const char *str);
 static FProduction *ParseExpression (FCommandLine &argv, int &parsept, bool nostring = false);
 static const char *CIsNum (const char *str);
 static FStringProd *NewStringProd (const FString& str);
-[[maybe_unused]] static FStringProd *NewStringProd (size_t len);
 static FDoubleProd *NewDoubleProd (double val);
 static FStringProd *DoubleToString (FProduction *prod);
 static FDoubleProd *StringToDouble (FProduction *prod);
