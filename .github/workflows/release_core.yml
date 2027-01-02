@@ -121,6 +121,11 @@ jobs:
             name='UZDoom-${{ inputs.title }}-Linux-ARM64'
             move "${artifact}"/*.zsync "${name}.AppImage.zsync" _
             move "${artifact}"/*.AppImage "${name}.AppImage" linux_arm
+
+            artifact='artifacts/Windows Clang-CL Release'
+            name='UZDoom-${{ inputs.title }}-ClangCL-x86_64'
+            move "${artifact}"/*.pdb.zip "${name}.pdb.zip" _
+            move "${artifact}"/*.zip "${name}.zip" windows_testing
           fi
 
           echo "platforms=$platforms" >> $GITHUB_OUTPUT
