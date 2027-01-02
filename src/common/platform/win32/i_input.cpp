@@ -521,7 +521,7 @@ bool I_InitInput (void *hwnd)
 	I_StartupXInput();
 
 	Printf ("I_StartupRawPS2\n");
-	I_StartupRawPS2();
+	// I_StartupRawPS2();
 
 	Printf ("I_StartupDirectInputJoystick\n");
 	I_StartupDirectInputJoystick();
